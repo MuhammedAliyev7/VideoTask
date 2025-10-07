@@ -1,0 +1,9 @@
+﻿<Window x:Class="UdpScreenshotClient.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="UDP Screenshot Client" Height="450" Width="800">
+    <StackPanel Margin="10">
+        <Button Name="btnRequest" Content="Screenshot Göndər" Height="30" Width="150" Click="btnRequest_Click" Margin="0,0,0,10"/>
+        <Image Name="imgScreenshot" Stretch="Uniform" />
+    </StackPanel>
+</Window>
